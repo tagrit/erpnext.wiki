@@ -1,5 +1,3 @@
-# 🐳 Tagrit Frappe Docker Dev Setup Guide
-
 ## 📌 Prerequisites
 
 Before starting, ensure your development environment meets the following requirements:
